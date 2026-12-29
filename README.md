@@ -34,12 +34,7 @@
 
 - `scripts/`：语料抓取、切块、BM25、混合检索、RAG 问答
 - `eval/`：200 道留出题、评测脚本、正式基线打分记录
-- `docs/`：阶段复盘
 
 ## 复现
 
 语料原文来自[维基文库](https://zh.wikisource.org)毛宗岗本《三国演义》（CC BY-SA），用 `scripts/fetch_corpus.py` 自行抓取，本仓库不分发原文。模型权重从 ModelScope 下载 `Qwen/Qwen3-4B-Instruct-2507`，向量模型 `BAAI/bge-small-zh-v1.5`。
-
-## 说明
-
-本项目为学习项目，AI 辅助开发：选型推理、脚本初稿与打分量规由 AI 协作，全部命令执行、报错定位、结果验收与决策由本人完成。每一步都有对照、有记录、能归因——这是我理解的 AI 工程工作流。
